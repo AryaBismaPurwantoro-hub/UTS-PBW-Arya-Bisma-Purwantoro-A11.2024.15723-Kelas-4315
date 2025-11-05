@@ -1,0 +1,84 @@
+/* Styling Global & Light Mode Default */
+:root {
+    --text-color-light: #333;
+    --bg-color-light: #f4f4f4;
+    --header-footer-bg-light: #fff;
+    --section-bg-light: #ffffff;
+    --border-color-light: #ddd;
+    --button-bg-light: #007bff;
+    --button-text-light: #ffffff;
+}
+
+/* Styling Dark Mode */
+.dark-mode {
+    --text-color-light: #e0e0e0;
+    --bg-color-light: #121212;
+    --header-footer-bg-light: #1f1f1f;
+    --section-bg-light: #2c2c2c;
+    --border-color-light: #444;
+    --button-bg-light: #4a4a4a;
+    --button-text-light: #ffffff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    transition: background-color 0.5s, color 0.5s; /* Animasi transisi smooth */
+    background-color: var(--bg-color-light);
+    color: var(--text-color-light);
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+header, footer {
+    background-color: var(--header-footer-bg-light);
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color-light);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    margin: 0;
+    color: var(--text-color-light);
+}
+
+/* Styling Konten Laptop */
+.laptop-type {
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    background-color: var(--section-bg-light);
+    border: 1px solid var(--border-color-light);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Styling Tombol Toggle */
+#mode-toggle {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: var(--button-bg-light);
+    color: var(--button-text-light);
+    transition: background-color 0.3s;
+}
+
+#mode-toggle:hover {
+    opacity: 0.8;
+}
+
+footer {
+    text-align: center;
+    border-top: 1px solid var(--border-color-light);
+    border-bottom: none;
+}
